@@ -1,4 +1,4 @@
-1. launch ec2 instance (t3.n or t3.m)
+1. launch ec2 instance (t3.n or t3.m aws sdk probably)
 2. install nvm on the instance (probably with user data)
 3. git clone down the repo (userdata again)
 4. node index.js /server.js (should be readable from the package.json)
