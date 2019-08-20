@@ -1,6 +1,7 @@
 ### Communication plan:
 
 How will your group communicate with each other?
+
 Slack
 
 ##### What is your strategy for ensuring everyone's voices are heard, and that contributions from both loud and soft voices are listened to?
