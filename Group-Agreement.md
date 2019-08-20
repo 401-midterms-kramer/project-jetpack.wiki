@@ -1,6 +1,6 @@
 ### Communication plan:
 
-How will your group communicate with each other?
+##### How will your group communicate with each other?
 
 Slack
 
